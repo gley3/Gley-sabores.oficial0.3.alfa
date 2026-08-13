@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>Gley Sabores | Braga</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Arial,sans-serif;background:#fff8ed;color:#3b2118}
+header{background:#32170e;padding:15px 6%;display:flex;align-items:center;justify-content:space-between;color:white;position:sticky;top:0;z-index:100;box-shadow:0 3px 15px #0002}
+.logo{font-family:Georgia,serif;font-size:36px;font-style:italic}.logo span{color:#d99a32}nav{display:flex;gap:22px}
+.idioma{display:flex;align-items:center;gap:6px}
+.idioma select{background:#fff;color:#32170e;border:0;border-radius:8px;padding:9px 10px;font-weight:bold;cursor:pointer}nav a{color:white;text-decoration:none;font-weight:bold}.telefone{background:#f57c16;padding:11px 14px;border-radius:9px;color:white;text-decoration:none;font-weight:bold}
+.hero{min-height:570px;display:grid;grid-template-columns:1fr 1fr;background:#3b1e13}.hero-texto{padding:65px;display:flex;flex-direction:column;justify-content:center;color:white}.pequeno{color:#e2a63c;font-weight:bold;letter-spacing:2px;margin-bottom:15px;text-transform:uppercase}.hero h1{font-family:Georgia,serif;font-size:54px;line-height:1.05;margin-bottom:25px}.hero h1 span{color:#e2a63c}.hero p{font-size:18px;line-height:1.7;max-width:520px;margin-bottom:30px;color:#f7e9dc}.botao{background:#279653;color:white;padding:16px 22px;border-radius:9px;text-decoration:none;font-weight:bold;width:max-content}
+.hero-foto{
+min-height:570px;
+padding:28px;
+display:grid;
+grid-template-columns:1fr 1fr;
+grid-template-rows:1.15fr .85fr;
+gap:14px;
+background:#2d160d;
+}
+.hero-foto .foto{
+border-radius:20px;
+background-position:center;
+background-size:cover;
+box-shadow:0 12px 28px #0006;
+overflow:hidden;
+position:relative;
+}
+.hero-foto .foto:after{
+content:"";
+position:absolute;
+inset:0;
+background:linear-gradient(180deg,transparent 55%,rgba(30,12,5,.28));
+}
+.hero-foto .foto-gley{
+grid-column:1 / 3;
+background-image:url("https://images.pexels.com/photos/958545/pexels-photo-958545.jpeg?auto=compress&cs=tinysrgb&w=1400");
+}
+.hero-foto .foto-coxinha{
+background-image:url("https://static.itdg.com.br/images/640-400/12d6edf758753748df23c3b69a2258fc/279010-original.jpg");
+}
+.hero-foto .foto-pastel{
+background-image:url("https://receitasbrasileira.com.br/storage/2025/01/As-10-melhores-comida-de-rua-brasileira-Sabores-do-Brasil-1024x683.png");
+}
+.menu-section{max-width:1150px;margin:auto;padding:70px 20px}.titulo{text-align:center;margin-bottom:40px}.titulo h2,.contacto h2{font-family:Georgia,serif;font-size:48px;margin-bottom:10px}.titulo p{color:#806b5b;font-size:18px}
+.destaques{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-bottom:60px}.card{background:white;border-radius:18px;padding:28px 20px;text-align:center;box-shadow:0 8px 25px #4628141f}.card .emoji{font-size:65px;margin-bottom:12px}.card h3{font-family:Georgia,serif;font-size:25px;margin-bottom:8px}.card p{color:#806b5b;line-height:1.5}
+.categoria{font-family:Georgia,serif;color:#6e3820;font-size:33px;margin:40px 0 20px;border-bottom:1px solid #dfc9a5;padding-bottom:10px}.lista{display:grid;grid-template-columns:1fr 1fr;gap:8px 25px}.produto{display:flex;justify-content:space-between;align-items:center;padding:15px 8px;border-bottom:1px solid #eadcc8;background:#ffffff8c}.preco{color:#a9601c;font-weight:bold;white-space:nowrap;margin-left:15px}
+.sumos-caixa{background:#fff;border-radius:18px;padding:25px;box-shadow:0 8px 25px #4628141a}.sumo-intro{text-align:center;color:#806b5b;margin-bottom:22px;line-height:1.6}.sumo-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.sumo{padding:14px;border-radius:12px;background:#fff7e8;border:1px solid #eadcc8}.sumo strong{display:block;margin-bottom:5px}.sumo small{color:#806b5b;line-height:1.4}
+.sobre{background:#3b2118;color:white;padding:70px 20px}.sobre-conteudo{max-width:1000px;margin:auto;text-align:center}.sobre h2{color:#e1aa4b;font-family:Georgia,serif;font-size:48px;margin-bottom:20px}.sobre p{line-height:1.8;color:#f3e3d1;font-size:17px;max-width:750px;margin:auto}.contacto{background:#f1dfc2;text-align:center;padding:70px 20px}.contacto p{margin:12px;font-size:17px}.contacto a{color:#713b20;font-weight:bold}.mapa{display:inline-block;margin-top:20px;padding:14px 22px;background:#279653;color:white!important;border-radius:9px;text-decoration:none}footer{background:#28130c;color:#ead9c2;text-align:center;padding:28px}
+.ia-botao{position:fixed;right:20px;bottom:125px;background:#32170e;color:white;border:3px solid #e2a63c;padding:13px 20px;border-radius:30px;font-weight:bold;cursor:pointer;z-index:500;box-shadow:0 5px 20px #0005}.ia-caixa{display:none;position:fixed;right:20px;bottom:180px;width:370px;max-width:calc(100% - 30px);background:white;border-radius:18px;box-shadow:0 10px 40px #0005;overflow:hidden;z-index:499}.ia-topo{background:#32170e;color:white;padding:17px;font-weight:bold;display:flex;justify-content:space-between;align-items:center}.ia-fechar{background:none;border:0;color:white;font-size:20px;cursor:pointer}.ia-mensagens{height:310px;overflow-y:auto;padding:15px;background:#fffaf3}.mensagem{margin-bottom:12px;padding:11px 13px;border-radius:12px;max-width:92%;line-height:1.5;word-wrap:break-word}.bot{background:#eadcc8}.usuario{background:#d6f1df;margin-left:auto}.ia-perguntas{padding:10px;display:flex;flex-wrap:wrap;gap:6px;border-top:1px solid #ddd}.pergunta{border:0;background:#f1dfc2;padding:8px 10px;border-radius:15px;cursor:pointer;font-size:12px}.ia-enviar{display:flex;border-top:1px solid #ddd}.ia-enviar input{flex:1;padding:14px;border:0;outline:none;font-size:15px}.ia-enviar button{background:#279653;color:white;border:0;padding:0 18px;font-weight:bold;cursor:pointer}
+@media(max-width:800px){
+.idioma{order:3;width:100%;justify-content:flex-end}.idioma select{padding:8px}
+.hero-foto{min-height:420px;padding:16px;grid-template-rows:1fr .8fr}
+header{padding:13px 18px;flex-wrap:wrap;gap:10px}.logo{font-size:30px}nav{display:none}.telefone{font-size:12px;padding:9px}.hero{grid-template-columns:1fr}.hero-texto{padding:50px 25px}.hero h1{font-size:42px}.hero-foto{min-height:320px}.destaques{grid-template-columns:1fr}.lista{grid-template-columns:1fr}.sumo-grid{grid-template-columns:1fr}.sobre h2,.titulo h2,.contacto h2{font-size:40px}.ia-botao{right:15px;bottom:90px}.ia-caixa{right:10px;bottom:145px;width:calc(100% - 20px)}}
+</style>
+</head>
+<body>
+<header><div class="logo">Gley <span>Sabores</span></div><nav><a href="#inicio">INÍCIO</a><a href="#menu">MENU</a><a href="#sobre">SOBRE</a><a href="#contacto">CONTACTO</a></nav><div class="idioma"><span>🌐</span><select id="seletorIdioma" aria-label="Idioma"><option value="pt">Português</option><option value="en">English</option><option value="es">Español</option><option value="fr">Français</option></select></div>
+<a class="telefone" href="tel:+351919037858">☎ +351 919 037 858</a></header>
+<section class="hero" id="inicio"><div class="hero-texto"><div class="pequeno" data-i18n="heroPequeno">Sabores brasileiros em Braga</div><h1 data-i18n="heroTitulo">O verdadeiro <span>sabor do Brasil</span> pertinho de você!</h1><p data-i18n="heroTexto">Coxinhas, pastéis, empadas, lanches, doces e sumos naturais preparados com carinho para trazer aquele gostinho do Brasil para Braga.</p><a class="botao" href="https://wa.me/351919037858" target="_blank" data-i18n="whatsappBotao">💬 FALAR PELO WHATSAPP</a></div><div class="hero-foto">
+<div class="foto foto-gley" title="Gley Sabores"></div>
+<div class="foto foto-coxinha" title="Coxinha"></div>
+<div class="foto foto-pastel" title="Pastel brasileiro"></div>
+</div></section>
+<main class="menu-section" id="menu"><div class="titulo"><h2 data-i18n="menuTitulo">Nosso Menu</h2><p data-i18n="menuSubtitulo">Confira nossas delícias brasileiras!</p></div>
+<div class="destaques"><div class="card"><h3>Coxinhas</h3><p>Coxinhas de frango e frango com catupiry.</p></div><div class="card"><h3>Pastéis</h3><p>Pastéis de queijo, pizza, frango e carne.</p></div><div class="card"><div class="emoji">🧃</div><h3>Sumos naturais</h3><p>Vários sabores preparados para acompanhar a sua refeição.</p></div></div>
+<h3 class="categoria" data-i18n="salgadosTitulo">Salgados</h3><div class="lista">
+<div class="produto"><strong>Coxinha de frango</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Coxinha frango / catupiry</strong><span class="preco">3,50 €</span></div><div class="produto"><strong>Bauru</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Empada de frango</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Empada de camarão</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Empada de queijo</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Samba — Cestinha de Coimbra</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Tarte de queijo</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Joelho de frango</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Joelho de queijo / frango</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Quiches diversas</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Esfirras diversas</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Kibe tradicional</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Kibe com queijo</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Bola de Braga</strong><span class="preco">3,00 €</span></div><div class="produto"><strong>Bola de queijo</strong><span class="preco">3,00 €</span></div></div>
+<h3 class="categoria" data-i18n="pasteisTitulo">Pastéis</h3><div class="lista"><div class="produto"><strong>Pastel de queijo</strong><span class="preco">4,00 €</span></div><div class="produto"><strong>Pastel de pizza</strong><span class="preco">4,00 €</span></div><div class="produto"><strong>Pastel de frango</strong><span class="preco">4,00 €</span></div><div class="produto"><strong>Pastel de carne</strong><span class="preco">4,00 €</span></div><div class="produto"><strong>Pastel de frango + queijo</strong><span class="preco">4,50 €</span></div><div class="produto"><strong>Pastel de carne + queijo</strong><span class="preco">4,50 €</span></div></div>
+<h3 class="categoria" data-i18n="lanchesTitulo">🍔 Lanches</h3><div class="lista"><div class="produto"><strong>Hambúrguer</strong><span class="preco">7,00 €</span></div><div class="produto"><strong>Hot Dog</strong><span class="preco">7,00 €</span></div></div>
+<h3 class="categoria" data-i18n="docesTitulo">🍫 Doces</h3><div class="lista"><div class="produto"><strong>Brigadeiro</strong><span class="preco">1,00 €</span></div><div class="produto"><strong>Beijinho</strong><span class="preco">1,00 €</span></div><div class="produto"><strong>Casadinho</strong><span class="preco">1,50 €</span></div></div>
+<h3 class="categoria" data-i18n="sumosTitulo">🧃 Sumos / Sucos naturais</h3><div class="sumos-caixa"><p class="sumo-intro">Sumos naturais de vários sabores.<br><strong>Todos os sumos: 4,00 € · Cajá e Caju: 4,50 €</strong><br><br><strong>🤖 Pergunte à nossa assistente qual sumo ou produto ela recomenda!</strong></p>
+<div class="sumo-grid"><div class="sumo"><strong>🥤 Cupuaçu — 4,00 €</strong><small>Sabor tropical marcante e cremoso.</small></div><div class="sumo"><strong>🍒 Acerola — 4,00 €</strong><small>Sabor frutado e refrescante.</small></div><div class="sumo"><strong>🍇 Açaí — 4,00 €</strong><small>Uma opção de sabor amazónico.</small></div><div class="sumo"><strong>🍈 Goiaba — 4,00 €</strong><small>Doce, aromática e refrescante.</small></div><div class="sumo"><strong>🥭 Manga — 4,00 €</strong><small>Doce e tropical.</small></div><div class="sumo"><strong>🍋 Maracujá — 4,00 €</strong><small>Aromático e refrescante.</small></div><div class="sumo"><strong>🍓 Morango — 4,00 €</strong><small>Frutado e saboroso.</small></div><div class="sumo"><strong>🍊 Caju — 4,50 €</strong><small>Sabor tropical brasileiro.</small></div><div class="sumo"><strong>🥑 Abacate — 4,00 €</strong><small>Opção cremosa.</small></div><div class="sumo"><strong>🥥 Coco — 4,00 €</strong><small>Clássico sabor tropical.</small></div><div class="sumo"><strong>🟢 Umbu — 4,00 €</strong><small>Ácido e refrescante.</small></div><div class="sumo"><strong>🟤 Tamarindo — 4,00 €</strong><small>Agridoce e diferente.</small></div><div class="sumo"><strong>🍫 Cacau — 4,00 €</strong><small>Sabor intenso de cacau.</small></div><div class="sumo"><strong>🥤 Vitamina de fruta — 4,00 €</strong><small>Opção cremosa preparada com fruta.</small></div><div class="sumo"><strong>🟠 Cajá — 4,50 €</strong><small>Sabor tropical, ácido e refrescante.</small></div></div></div></main>
+<section class="sobre" id="sobre"><div class="sobre-conteudo"><h2 data-i18n="sobreTitulo">Feito com amor.</h2><p>Na Gley Sabores, cada receita é preparada com ingredientes selecionados e aquele toque especial que deixa a comida brasileira ainda mais saborosa.</p><br><p>Coxinhas, pastéis, salgados, lanches, doces e sumos preparados para você matar a saudade dos sabores do Brasil.</p></div></section>
+<section class="contacto" id="contacto"><h2 data-i18n="contactoTitulo">Onde estamos</h2><p>📍 Av. da Liberdade 571</p><p>Braga, Portugal</p><p>📞 <a href="tel:+351919037858">+351 919 037 858</a></p><p>💬 <a href="https://wa.me/351919037858" target="_blank">Falar pelo WhatsApp</a></p><p>⏰ Segunda a sábado: 07:00 às 20:00</p><p>Domingo: Fechado</p><a class="mapa" href="https://www.google.com/maps/search/?api=1&query=Av.+da+Liberdade+571,+Braga,+Portugal" target="_blank">📍 VER NO GOOGLE MAPS</a></section>
+<footer>© 2026 Gley Sabores · Sabores brasileiros em Braga ❤️</footer>
+<button class="ia-botao" onclick="abrirIA()">🤖 Falar com a IA</button>
+<div class="ia-caixa" id="iaCaixa"><div class="ia-topo"><span>🤖 Assistente Gley Sabores</span><button class="ia-fechar" onclick="abrirIA()">✕</button></div><div class="ia-mensagens" id="mensagens"><div class="mensagem bot">👋 Olá! Sou a assistente da Gley Sabores!<br><br>Posso ajudar com o menu, preços, sumos, horários, localização e pedidos.<br><br>Também posso <strong>recomendar um produto</strong> para você experimentar. 😋</div></div>
+<div class="ia-perguntas"><button class="pergunta" onclick="perguntar('O que vocês têm?')">🍽️ Menu</button><button class="pergunta" onclick="perguntar('Qual é o melhor?')">⭐ Recomenda</button><button class="pergunta" onclick="perguntar('Quais sumos vocês têm?')">🧃 Sumos</button><button class="pergunta" onclick="perguntar('Qual pastel você recomenda?')">🥠 Pastel</button><button class="pergunta" onclick="perguntar('Qual salgado você recomenda?')">🥟 Salgado</button><button class="pergunta" onclick="perguntar('Qual é o preço da coxinha?')">💰 Preços</button><button class="pergunta" onclick="perguntar('Qual é o horário?')">⏰ Horário</button><button class="pergunta" onclick="perguntar('Onde vocês estão?')">📍 Local</button></div>
+<div class="ia-enviar"><input id="entradaIA" type="text" placeholder="Digite sua pergunta..." autocomplete="off"><button onclick="enviarPergunta()">Enviar</button></div></div>
+<script>
+const traducoes={
+pt:{
+navInicio:"INÍCIO",navMenu:"MENU",navSobre:"SOBRE",navContacto:"CONTACTO",
+heroPequeno:"Sabores brasileiros em Braga",heroTitulo:'O verdadeiro <span>sabor do Brasil</span> pertinho de você!',
+heroTexto:"Coxinhas, pastéis, empadas, lanches, doces e sumos naturais preparados com carinho para trazer aquele gostinho do Brasil para Braga.",
+whatsappBotao:"💬 FALAR PELO WHATSAPP",menuTitulo:"Nosso Menu",menuSubtitulo:"Confira nossas delícias brasileiras!",
+salgadosTitulo:"Salgados",pasteisTitulo:"Pastéis",lanchesTitulo:"🍔 Lanches",docesTitulo:"🍫 Doces",sumosTitulo:"🧃 Sumos / Sucos naturais",
+sobreTitulo:"Feito com amor.",contactoTitulo:"Onde estamos",placeholder:"Digite sua pergunta...",enviar:"Enviar"
+},
+en:{
+navInicio:"HOME",navMenu:"MENU",navSobre:"ABOUT",navContacto:"CONTACT",
+heroPequeno:"Brazilian flavors in Braga",heroTitulo:'The true <span>taste of Brazil</span> close to you!',
+heroTexto:"Coxinhas, pastries, savory snacks, sandwiches, sweets and natural juices made with care to bring the taste of Brazil to Braga.",
+whatsappBotao:"💬 CHAT ON WHATSAPP",menuTitulo:"Our Menu",menuSubtitulo:"Check out our Brazilian treats!",
+salgadosTitulo:"Savory Snacks",pasteisTitulo:"Pastries",lanchesTitulo:"🍔 Snacks",docesTitulo:"🍫 Sweets",sumosTitulo:"🧃 Natural Juices",
+sobreTitulo:"Made with love.",contactoTitulo:"Where we are",placeholder:"Type your question...",enviar:"Send"
+},
+es:{
+navInicio:"INICIO",navMenu:"MENÚ",navSobre:"SOBRE NOSOTROS",navContacto:"CONTACTO",
+heroPequeno:"Sabores brasileños en Braga",heroTitulo:'El verdadero <span>sabor de Brasil</span> cerca de ti!',
+heroTexto:"Coxinhas, pasteles, salados, bocadillos, dulces y zumos naturales preparados con cariño para llevar el sabor de Brasil a Braga.",
+whatsappBotao:"💬 HABLAR POR WHATSAPP",menuTitulo:"Nuestro Menú",menuSubtitulo:"¡Descubre nuestras delicias brasileñas!",
+salgadosTitulo:"Salados",pasteisTitulo:"Pasteles",lanchesTitulo:"🍔 Bocadillos",docesTitulo:"🍫 Dulces",sumosTitulo:"🧃 Zumos naturales",
+sobreTitulo:"Hecho con amor.",contactoTitulo:"Dónde estamos",placeholder:"Escribe tu pregunta...",enviar:"Enviar"
+},
+fr:{
+navInicio:"ACCUEIL",navMenu:"MENU",navSobre:"À PROPOS",navContacto:"CONTACT",
+heroPequeno:"Saveurs brésiliennes à Braga",heroTitulo:'Le vrai <span>goût du Brésil</span> près de chez vous !',
+heroTexto:"Coxinhas, pâtisseries, snacks salés, sandwiches, douceurs et jus naturels préparés avec soin pour apporter le goût du Brésil à Braga.",
+whatsappBotao:"💬 PARLER SUR WHATSAPP",menuTitulo:"Notre Menu",menuSubtitulo:"Découvrez nos spécialités brésiliennes !",
+salgadosTitulo:"Snacks salés",pasteisTitulo:"Pâtisseries",lanchesTitulo:"🍔 Snacks",docesTitulo:"🍫 Douceurs",sumosTitulo:"🧃 Jus naturels",
+sobreTitulo:"Fait avec amour.",contactoTitulo:"Où nous trouver",placeholder:"Écrivez votre question...",enviar:"Envoyer"
+}
+};
+
+const respostas={
+pt:{
+melhor:["😋 Eu recomendo a <strong>coxinha de frango</strong>!","🥠 Eu escolheria o <strong>pastel de frango + queijo</strong>.","🧃 Para algo refrescante, recomendo o <strong>sumo de maracujá</strong>.","🥟 Minha escolha seria a <strong>coxinha de frango com catupiry</strong>.","🥭 Para um sabor tropical, experimente o <strong>sumo de manga</strong>."],
+sumos:"🧃 Temos vários sumos: cupuaçu, acerola, açaí, goiaba, manga, maracujá, morango, cajá, caju, abacate, coco, umbu, tamarindo, cacau e vitamina de fruta. Os sumos custam <strong>4,00 €</strong>; <strong>cajá e caju 4,50 €</strong>.",
+precos:"💰 Coxinha de frango: <strong>3,00 €</strong>. Coxinha frango/catupiry: <strong>3,50 €</strong>. Pastéis: <strong>4,00 €</strong>; frango + queijo e carne + queijo: <strong>4,50 €</strong>. Hambúrguer e Hot Dog: <strong>7,00 €</strong>. Brigadeiro: <strong>1,00 €</strong>. Beijinho: <strong>1,00 €</strong>. Casadinho: <strong>1,50 €</strong>. Sumos: <strong>4,00 €</strong>; cajá e caju: <strong>4,50 €</strong>.",
+menu:"🍽️ Temos coxinhas, pastéis, empadas, kibes, esfirras, quiches, lanches, doces e vários sumos naturais.",
+horario:"⏰ Segunda a sábado, das <strong>07:00 às 20:00</strong>. Domingo fechado.",
+local:"📍 Av. da Liberdade 571, Braga, Portugal.",
+obrigado:"🥰 De nada! Esperamos que aproveite os sabores da Gley Sabores!"
+},
+en:{
+melhor:["😋 I recommend the <strong>chicken coxinha</strong>!","🥠 I would choose the <strong>chicken + cheese pastry</strong>.","🧃 For something refreshing, I recommend the <strong>passion fruit juice</strong>.","🥟 My choice would be the <strong>chicken coxinha with catupiry</strong>.","🥭 For a tropical flavor, try the <strong>mango juice</strong>."],
+sumos:"🧃 We have cupuaçu, acerola, açaí, guava, mango, passion fruit, strawberry, cajá, cashew, avocado, coconut, umbu, tamarind, cocoa and fruit smoothie. Juices are <strong>€4.00</strong>; <strong>cajá and cashew €4.50</strong>.",
+precos:"💰 Chicken coxinha: <strong>€3.00</strong>. Chicken/catupiry coxinha: <strong>€3.50</strong>. Pastries: <strong>€4.00</strong>; chicken + cheese and meat + cheese: <strong>€4.50</strong>. Burger and Hot Dog: <strong>€7.00</strong>. Brigadeiro: <strong>€1.00</strong>. Beijinho: <strong>€1.00</strong>. Casadinho: <strong>€1.50</strong>. Juices: <strong>€4.00</strong>; cajá and cashew: <strong>€4.50</strong>.",
+menu:"🍽️ We have coxinhas, pastries, empadas, kibbeh, esfihas, quiches, snacks, sweets and natural juices.",
+horario:"⏰ Monday to Saturday, 07:00–20:00. Closed Sunday.",
+local:"📍 Av. da Liberdade 571, Braga, Portugal.",
+obrigado:"🥰 You're welcome! Enjoy the flavors of Gley Sabores!"
+},
+es:{
+melhor:["😋 Recomiendo la <strong>coxinha de pollo</strong>!","🥠 Yo elegiría el <strong>pastel de pollo + queso</strong>.","🧃 Para algo refrescante, recomiendo el <strong>zumo de maracuyá</strong>.","🥟 Mi elección sería la <strong>coxinha de pollo con catupiry</strong>.","🥭 Para un sabor tropical, prueba el <strong>zumo de mango</strong>."],
+sumos:"🧃 Tenemos cupuaçu, acerola, açaí, guayaba, mango, maracuyá, fresa, cajá, anacardo, aguacate, coco, umbu, tamarindo, cacao y batido de fruta. Los zumos cuestan <strong>4,00 €</strong>; <strong>cajá y anacardo 4,50 €</strong>.",
+precos:"💰 Coxinha de pollo: <strong>3,00 €</strong>. Coxinha pollo/catupiry: <strong>3,50 €</strong>. Pasteles: <strong>4,00 €</strong>; pollo + queso y carne + queso: <strong>4,50 €</strong>. Hamburguesa y Hot Dog: <strong>7,00 €</strong>. Brigadeiro: <strong>1,00 €</strong>. Beijinho: <strong>1,00 €</strong>. Casadinho: <strong>1,50 €</strong>. Zumos: <strong>4,00 €</strong>; cajá y anacardo: <strong>4,50 €</strong>.",
+menu:"🍽️ Tenemos coxinhas, pasteles, empadas, kibe, esfirras, quiches, bocadillos, dulces y zumos naturales.",
+horario:"⏰ De lunes a sábado, de <strong>07:00 a 20:00</strong>. Domingo cerrado.",
+local:"📍 Av. da Liberdade 571, Braga, Portugal.",
+obrigado:"🥰 ¡De nada! ¡Disfruta de los sabores de Gley Sabores!"
+},
+fr:{
+melhor:["😋 Je recommande la <strong>coxinha au poulet</strong> !","🥠 Je choisirais la <strong>pâtisserie poulet + fromage</strong>.","🧃 Pour quelque chose de rafraîchissant, je recommande le <strong>jus de fruit de la passion</strong>.","🥟 Mon choix serait la <strong>coxinha au poulet et catupiry</strong>.","🥭 Pour une saveur tropicale, essayez le <strong>jus de mangue</strong>."],
+sumos:"🧃 Nous avons cupuaçu, acérola, açaï, goyave, mangue, fruit de la passion, fraise, cajá, noix de cajou, avocat, coco, umbu, tamarin, cacao et smoothie aux fruits. Les jus coûtent <strong>4,00 €</strong> ; <strong>cajá et noix de cajou 4,50 €</strong>.",
+precos:"💰 Coxinha au poulet : <strong>3,00 €</strong>. Coxinha poulet/catupiry : <strong>3,50 €</strong>. Pâtisseries : <strong>4,00 €</strong> ; poulet + fromage et viande + fromage : <strong>4,50 €</strong>. Burger et Hot Dog : <strong>7,00 €</strong>. Brigadeiro : <strong>1,00 €</strong>. Beijinho : <strong>1,00 €</strong>. Casadinho : <strong>1,50 €</strong>. Jus : <strong>4,00 €</strong> ; cajá et noix de cajou : <strong>4,50 €</strong>.",
+menu:"🍽️ Nous proposons des coxinhas, pâtisseries, empadas, kibe, esfirras, quiches, snacks, douceurs et jus naturels.",
+horario:"⏰ Du lundi au samedi, de <strong>07h00 à 20h00</strong>. Fermé le dimanche.",
+local:"📍 Av. da Liberdade 571, Braga, Portugal.",
+obrigado:"🥰 Avec plaisir ! Profitez des saveurs de Gley Sabores !"
+}
+};
+
+let idiomaAtual=localStorage.getItem("gleyIdioma")||"pt";
+
+function normalizar(t){
+return t.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"");
+}
+function escolher(lista){return lista[Math.floor(Math.random()*lista.length)]}
+
+function aplicarIdioma(lang){
+idiomaAtual=lang; localStorage.setItem("gleyIdioma",lang);
+document.documentElement.lang=lang==="pt"?"pt-PT":lang;
+document.querySelectorAll("[data-i18n]").forEach(el=>{
+const chave=el.getAttribute("data-i18n");
+if(traducoes[lang][chave]) el.innerHTML=traducoes[lang][chave];
+});
+const inp=document.getElementById("entradaIA");
+if(inp) inp.placeholder=traducoes[lang].placeholder;
+const btn=document.querySelector(".ia-enviar button");
+if(btn) btn.textContent=traducoes[lang].enviar;
+}
+function abrirIA(){
+const caixa=document.getElementById("iaCaixa");
+caixa.style.display=caixa.style.display==="block"?"none":"block";
+if(caixa.style.display==="block") setTimeout(()=>document.getElementById("entradaIA").focus(),100);
+}
+function adicionarMensagem(texto,tipo){
+const d=document.createElement("div"); d.className="mensagem "+tipo; d.innerHTML=texto;
+const m=document.getElementById("mensagens"); m.appendChild(d); m.scrollTop=m.scrollHeight;
+}
+function perguntar(t){document.getElementById("entradaIA").value=t;enviarPergunta()}
+
+function responder(pergunta){
+const p=normalizar(pergunta), r=respostas[idiomaAtual];
+if(!p) return idiomaAtual==="pt"?"Digite uma pergunta 😊":idiomaAtual==="en"?"Type a question 😊":idiomaAtual==="es"?"Escribe una pregunta 😊":"Écrivez une question 😊";
+if(p.includes("melhor")||p.includes("recomenda")||p.includes("recommend")||p.includes("mejor")||p.includes("recommande")) return escolher(r.melhor);
+if(p.includes("sumo")||p.includes("suco")||p.includes("juice")||p.includes("zumo")||p.includes("jus")) return r.sumos;
+if(p.includes("preco")||p.includes("quanto")||p.includes("custa")||p.includes("price")||p.includes("precio")||p.includes("prix")||p.includes("valor")) return r.precos;
+if(p.includes("horario")||p.includes("abre")||p.includes("fecha")||p.includes("hours")||p.includes("horario")||p.includes("horaire")) return r.horario;
+if(p.includes("onde")||p.includes("local")||p.includes("endereco")||p.includes("morada")||p.includes("where")||p.includes("donde")||p.includes("où")) return r.local;
+if(p.includes("menu")||p.includes("tem")||p.includes("vendem")||p.includes("have")||p.includes("menu")||p.includes("tienen")) return r.menu;
+if(p.includes("obrigado")||p.includes("obrigada")||p.includes("thanks")||p.includes("gracias")||p.includes("merci")) return r.obrigado;
+return idiomaAtual==="pt"?"🤔 Posso ajudar com menu, preços, sumos, recomendações, horário ou localização.":idiomaAtual==="en"?"🤔 I can help with the menu, prices, juices, recommendations, opening hours or location.":idiomaAtual==="es"?"🤔 Puedo ayudar con el menú, precios, zumos, recomendaciones, horario o ubicación.":"🤔 Je peux vous aider avec le menu, les prix, les jus, les recommandations, les horaires ou l’adresse.";
+}
+function enviarPergunta(){
+const input=document.getElementById("entradaIA"), texto=input.value.trim(); if(!texto)return;
+adicionarMensagem(texto,"usuario"); input.value="";
+setTimeout(()=>adicionarMensagem(responder(texto),"bot"),300);
+}
+document.getElementById("entradaIA").addEventListener("keydown",e=>{if(e.key==="Enter")enviarPergunta()});
+document.getElementById("seletorIdioma").value=idiomaAtual;
+document.getElementById("seletorIdioma").addEventListener("change",e=>aplicarIdioma(e.target.value));
+aplicarIdioma(idiomaAtual);
+</script>
+</body>
+</html>
